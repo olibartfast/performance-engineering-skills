@@ -15,6 +15,19 @@ Related repositories:
 - [olibartfast/ai-engineering-skills](https://github.com/olibartfast/ai-engineering-skills)
   for model porting and parity gates before performance tuning
 
+## Install globally for Codex
+
+Run this command from any directory to make every skill in this repository available
+to Codex across your projects. You need Node.js and `npx`.
+
+```bash
+npx --yes skills@latest add olibartfast/performance-engineering-skills --global --agent codex --skill '*' --yes
+```
+
+Open Codex in another project and type `$` to find the installed skills.
+To install just one skill, replace `'*'` with its name. Omit `--global` only if you
+want to install into the current project.
+
 ## CPU Bundle
 
 Install the complete CPU optimization bundle:
@@ -39,7 +52,7 @@ Pass additional supported `skills add` options after the script name; for exampl
 
 ```bash
 ./scripts/install-cpu-optimization-skills.sh --global
-./scripts/install-cpu-optimization-skills.sh --agent codex
+./scripts/install-cpu-optimization-skills.sh --global --agent codex
 ./scripts/install-cpu-optimization-skills.sh --agent '*'
 ```
 
@@ -77,7 +90,7 @@ Pass additional supported `skills add` options after the script name; for exampl
 
 ```bash
 ./scripts/install-cuda-parallel-programming-skills.sh --global
-./scripts/install-cuda-parallel-programming-skills.sh --agent codex
+./scripts/install-cuda-parallel-programming-skills.sh --global --agent codex
 ./scripts/install-cuda-parallel-programming-skills.sh --agent '*'
 ```
 
